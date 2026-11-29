@@ -1,0 +1,86 @@
+name: Reporte de bug
+description: Informa de un error en el juego
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar el problema. Cuanta más información den, más rápido podremos reproducirlo.
+
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción del problema
+      description: Qué ocurre en el juego.
+      placeholder: Describe el problema en una o dos frases.
+    validations:
+      required: true
+
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducir
+      description: Secuencia exacta de acciones que provoca el error.
+      placeholder: |
+        1. Abrir index.html
+        2. Pulsar ...
+        3. Ver ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamiento esperado
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamiento actual
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área afectada
+      options:
+        - Movimiento / rotación de piezas
+        - Colisiones
+        - Puntuación / niveles
+        - Pausa / reinicio
+        - Renderizado (canvas, ghost, siguiente pieza)
+        - Otra / no sé
+    validations:
+      required: true
+
+  - type: input
+    id: navegador
+    attributes:
+      label: Navegador y versión
+      placeholder: Chrome 128, Firefox 130, Safari 17...
+    validations:
+      required: true
+
+  - type: input
+    id: sistema
+    attributes:
+      label: Sistema operativo
+      placeholder: Windows 11, macOS 14, Android 15...
+    validations:
+      required: true
+
+  - type: textarea
+    id: consola
+    attributes:
+      label: Errores de la consola (opcional)
+      description: Abre las herramientas de desarrollo (F12), pestaña Console, y pega aquí los errores en rojo.
+      render: text
+
+  - type: textarea
+    id: capturas
+    attributes:
+      label: Capturas o grabación (opcional)

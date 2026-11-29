@@ -1,0 +1,25 @@
+name: Sugerencia de mejora
+description: Propón una nueva función o un cambio en el juego
+title: "[Mejora] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: Qué te gustaría que hiciera el juego.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivacion
+    attributes:
+      label: Motivación
+      description: Qué problema resuelve o por qué aporta valor.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas (opcional)
