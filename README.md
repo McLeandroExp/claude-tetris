@@ -179,6 +179,10 @@ Algunos parámetros fáciles de tunear en `game.js`:
 
 > Si cambias `COLS`, `ROWS` o `BLOCK`, recuerda ajustar también `width` y `height` del `<canvas id="board">` en `index.html` para que coincida (`COLS × BLOCK` × `ROWS × BLOCK`).
 
+### Tema claro / oscuro
+
+El botón de la esquina superior derecha alterna entre el tema oscuro (por defecto) y el claro. La elección se guarda en `localStorage` y se mantiene entre sesiones. Los colores de la interfaz son variables CSS definidas en `:root` y `[data-theme="light"]` en `style.css`.
+
 ---
 
 ## Licencia
